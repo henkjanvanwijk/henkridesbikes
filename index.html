@@ -1,50 +1,204 @@
 <!doctype html>
-<html lang="en">
+<html lang="nl">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Henk Rides Bikes</title>
-  <meta name="description" content="Henk Rides Bikes — old motorcycles, garage builds, riding trips and questionable ideas." />
-  <meta property="og:title" content="Henk Rides Bikes" />
-  <meta property="og:description" content="Motorcycle adventures, garage builds and old bikes taken further than intended." />
-  <meta property="og:image" content="hero.jpg" />
-  <meta name="theme-color" content="#ebe6dc" />
-  <link rel="icon" type="image/png" href="logo.png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Henk Rides Bikes — Shop</title>
+  <meta name="description" content="Ontdek Henk Rides Bikes: motoravonturen, de CFMOTO 450MT en een motor-ABC voor de kleinste motorliefhebbers.">
+  <meta property="og:title" content="Henk Rides Bikes">
+  <meta property="og:description" content="Motoravonturen, de CFMOTO 450MT en een motor-ABC voor de allerkleinsten.">
+  <meta property="og:image" content="https://henkridesbikes.com/hero.jpg">
+  <meta name="theme-color" content="#ebe6dc">
+  <link rel="icon" type="image/png" href="logo.png">
   <style>
-    :root{--bg:#ebe6dc;--paper:#f8f2e9;--text:#11100f;--muted:#625d55;--orange:#f47b00;--line:rgba(17,16,15,.10);--shadow:0 14px 32px rgba(30,25,18,.12),0 2px 8px rgba(30,25,18,.08)}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh;overflow-x:hidden;background:radial-gradient(circle at 12% 0%,rgba(255,255,255,.68),transparent 34%),radial-gradient(circle at 92% 6%,rgba(244,123,0,.10),transparent 31%),radial-gradient(circle at 85% 80%,rgba(38,167,223,.08),transparent 34%),var(--bg)}
-    a{color:inherit;text-decoration:none}.site-shell{min-height:100vh;display:flex;flex-direction:column}
-    .topbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);background:rgba(235,230,220,.82);border-bottom:1px solid rgba(17,16,15,.08)}
-    .topbar-inner{width:min(1120px,100%);margin:0 auto;padding:12px 16px 10px}.brandrow{display:flex;align-items:center;gap:10px;margin-bottom:10px}.mini-logo{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid rgba(255,255,255,.82);box-shadow:0 6px 16px rgba(30,25,18,.12)}.brandname{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:20px;letter-spacing:-.025em}
-    .page-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative}.page-nav button{border:0;background:transparent;padding:10px 4px 12px;font:inherit;font-size:12.5px;font-weight:900;color:rgba(17,16,15,.48);cursor:pointer;transition:color .2s ease}.page-nav button.active{color:var(--text)}.nav-track{position:absolute;left:0;right:0;bottom:1px;height:3px;border-radius:99px;background:rgba(17,16,15,.10);overflow:hidden}.nav-indicator{width:25%;height:100%;border-radius:99px;background:var(--orange);transform:translateX(0%);transition:transform .28s ease}
-    .pages{display:flex;width:400%;flex:1;transition:transform .36s cubic-bezier(.22,.61,.36,1);touch-action:pan-y}.page{width:25%;flex:0 0 25%;padding:20px 16px 44px}.page-inner{width:min(1120px,100%);margin:0 auto}
-    .hero-header{text-align:center;padding:6px 0 16px}.logo{width:104px;height:104px;border-radius:50%;object-fit:cover;background:#fff;border:7px solid rgba(255,255,255,.78);box-shadow:var(--shadow)}h1,h2,h3{font-family:Georgia,'Times New Roman',serif}h1{font-size:clamp(42px,10vw,70px);line-height:.92;margin:14px auto 6px;letter-spacing:-.045em;max-width:780px}.tagline{font-family:Georgia,'Times New Roman',serif;font-size:clamp(21px,5vw,34px);font-weight:900;line-height:1.02;margin:0;color:#171514}
-    .hero-card,.section{background:rgba(248,242,233,.76);border:1px solid rgba(255,255,255,.44);border-radius:30px;box-shadow:var(--shadow)}.hero-card{display:grid;gap:16px;padding:14px;margin:10px 0 18px}.hero-photo{width:100%;height:clamp(280px,68vw,430px);object-fit:cover;object-position:center 44%;border-radius:22px;display:block;border:1px solid rgba(17,16,15,.06)}.intro{padding:4px 4px 2px;color:var(--muted);font-weight:750;line-height:1.56;font-size:15.5px}.intro p{margin:0 0 10px}.intro .intro-lead{color:#161514;font-weight:900;font-size:1.04em}.intro p:last-child{margin-bottom:0;color:var(--orange);font-weight:900;font-style:italic}
-    .home-grid{display:grid;gap:16px}.linkgrid{display:grid;gap:12px}.linkcard{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:12px;min-height:72px;padding:14px 16px;border-radius:20px;background:rgba(248,242,233,.86);box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.38);transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;overflow:hidden}.linkcard:hover{transform:translateY(-2px);border-color:rgba(244,123,0,.55);box-shadow:0 19px 36px rgba(30,25,18,.16)}.linkcard.primary{background:linear-gradient(135deg,rgba(244,123,0,.98),rgba(255,152,45,.95));color:#111}.icon{font-size:25px;text-align:center;font-weight:900;line-height:1}.label{font-family:Georgia,'Times New Roman',serif;font-size:23px;font-weight:900;line-height:1.04}.sub{margin-top:4px;color:rgba(17,16,15,.62);font-size:13.5px;font-weight:850;line-height:1.35;word-break:break-word}.primary .sub{color:rgba(17,16,15,.70)}.contact-note{margin-top:6px;color:rgba(17,16,15,.48);font-size:11.5px;font-weight:750;line-height:1.25;font-style:italic}
-    .page-title{margin:8px 0 18px}.page-title h2{font-size:clamp(36px,8vw,56px);line-height:.95;margin:0 0 8px;letter-spacing:-.035em}.page-title p{margin:0;color:var(--muted);font-weight:750;line-height:1.5;max-width:720px}.section{padding:18px;margin-bottom:16px}.section h3{font-size:28px;line-height:1;margin:0 0 10px;letter-spacing:-.025em}.section p{color:var(--muted);font-weight:750;line-height:1.5;margin:0 0 12px;font-size:14.5px}.gear-grid,.garage,.routes-grid{display:grid;gap:12px}.card{padding:16px;border-radius:18px;background:rgba(255,255,255,.35);border:1px solid var(--line)}.card h3{font-size:22px;margin:0 0 6px}.card .subtitle{color:var(--orange);font-weight:900;font-size:13px;margin:0 0 8px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}.chip{font-size:12px;font-weight:900;line-height:1;padding:8px 10px;border-radius:999px;background:rgba(17,16,15,.07);color:rgba(17,16,15,.72)}.placeholder{border:2px dashed rgba(17,16,15,.14);background:rgba(255,255,255,.20)}.placeholder strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:21px;margin-bottom:6px}.footer{text-align:center;color:var(--muted);font-weight:800;font-size:12.5px;line-height:1.4;padding:20px 0 0}
-    @media (min-width:760px){.topbar-inner{padding:14px 28px 10px}.page{padding:28px 28px 60px}.brandrow{margin-bottom:8px}.page-nav button{font-size:14px}.hero-card{grid-template-columns:minmax(300px,420px) 1fr;align-items:center;gap:22px;padding:18px;margin:8px 0 22px;border-radius:34px}.hero-photo{height:460px;border-radius:26px}.intro{font-size:16.5px;padding:4px 8px}.home-grid{grid-template-columns:350px minmax(0,1fr);align-items:start}.linkgrid{position:sticky;top:128px}.gear-grid,.garage,.routes-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding:22px}}
-    @media (min-width:1040px){.hero-card{grid-template-columns:390px 1fr}.hero-photo{height:490px}.intro{font-size:17px;max-width:610px}.label{font-size:25px}.linkcard{min-height:78px}}
-    @media (max-width:410px){.topbar-inner{padding:10px 12px 8px}.mini-logo{width:38px;height:38px}.brandname{font-size:18px}.page-nav{gap:2px}.page-nav button{font-size:11.5px;padding-inline:2px}.page{padding:18px 14px 42px}.logo{width:94px;height:94px;border-width:6px}h1{font-size:43px}.tagline{font-size:22px}.hero-card{padding:11px;border-radius:24px}.hero-photo{height:300px;border-radius:18px}.intro{font-size:14.5px}.label{font-size:21px}.linkcard{grid-template-columns:40px 1fr;padding:13px 14px;min-height:68px}.section{padding:16px}}
-    @media (prefers-reduced-motion:reduce){.pages,.nav-indicator,.linkcard{transition:none}}
+    :root{--bg:#ebe6dc;--paper:#f8f2e9;--text:#11100f;--muted:#625d55;--orange:#f47b00;--line:rgba(17,16,15,.14);--shadow:0 12px 30px rgba(30,25,18,.10),0 2px 6px rgba(30,25,18,.06)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:130px}
+    body{margin:0;color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.55;min-height:100vh;background:radial-gradient(circle at 12% 0%,rgba(255,255,255,.68),transparent 34%),radial-gradient(circle at 92% 6%,rgba(244,123,0,.10),transparent 31%),var(--bg)}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    button:focus-visible,a:focus-visible{outline:2px solid #111;outline-offset:4px}
+    [hidden]{display:none!important}
+    h1,h2,h3{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.035em;line-height:1.1;margin:0}
+    p{margin:0}
+    .shell{min-height:100vh;display:flex;flex-direction:column}
+    .topbar{position:sticky;top:0;z-index:5;backdrop-filter:blur(16px);background:rgba(235,230,220,.94);border-bottom:1px solid var(--line)}
+    .topbar-inner,.page,.footer-inner{width:min(1120px,100%);margin:0 auto;padding-inline:24px}
+    .brandrow{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:10px;font:900 clamp(18px,3vw,24px)/1.1 Georgia,serif}
+    .mini-logo{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid #fff;box-shadow:0 4px 12px #21180d14}
+    .languages{display:flex;align-items:center;gap:2px;background:#ffffff75;border:1px solid var(--line);border-radius:100px;padding:3px;flex-shrink:0}
+    .languages button{min-width:40px;padding:6px 8px;border:0;border-radius:100px;background:none;color:var(--muted);font-size:13px;font-weight:800;cursor:pointer}
+    .languages button[aria-pressed=true]{background:var(--text);color:#fff}
+    .page-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .page-nav a{border-bottom:3px solid transparent;text-align:center;padding:11px 5px 13px;color:var(--muted);font-size:15px;font-weight:800}
+    .page-nav a[aria-current=page]{border-color:var(--orange);color:var(--text)}
+    main{flex:1}
+    .page{padding-block:36px 52px}
+    .page-title{margin-bottom:20px}
+    .page-title h1{font-size:clamp(34px,6vw,48px)}
+    .page-title p{color:var(--muted);font-size:16px;margin-top:8px;max-width:60ch}
+    .catalog{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+    .product-card{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,5vw,56px);align-items:center;background:var(--paper);border:1px solid #fff7;border-radius:30px;padding:clamp(18px,4vw,36px);box-shadow:var(--shadow)}
+    .catalog .product-card:not(:only-child){grid-template-columns:1fr;gap:20px;align-content:start}
+    .product-media{aspect-ratio:1/1;border-radius:20px;background:#e6d9c6;display:grid;place-items:center;overflow:hidden;position:relative;text-align:center}
+    .letter-art{padding:22px}
+    .letter-art strong{font:900 clamp(64px,12vw,126px)/.8 Georgia,serif;letter-spacing:-.09em;color:#3e342a;display:block;margin-bottom:16px}
+    .letter-art strong span{color:#d36400}
+    .letter-art p{font-size:13px;font-weight:700;color:#62584b}
+    .product-info{min-width:0}
+    .status{display:inline-flex;align-items:center;gap:7px;border-radius:100px;background:#f8dfc0;padding:6px 12px;font-size:13px;font-weight:800;color:#6b3700;margin-bottom:14px}
+    .status::before{content:"";width:8px;height:8px;background:#d36400;border-radius:50%}
+    .product-info h2{font-size:clamp(30px,5vw,48px);max-width:20ch;margin-bottom:15px}
+    .product-info>p{font-size:17px;color:var(--muted);max-width:44ch}
+    .product-details{display:flex;flex-wrap:wrap;gap:14px 28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;margin:20px 0}
+    .product-details dt{color:var(--muted);font-size:12px}
+    .product-details dd{margin:3px 0 0;font-weight:800;font-size:15px}
+    .availability{display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:14px}
+    .availability strong{color:var(--text);display:block}
+    .about-teaser{margin-top:24px;border:1px solid var(--line);border-radius:24px;display:grid;grid-template-columns:180px minmax(0,1fr);gap:18px;padding:14px;background:#ffffff45;align-items:center}
+    .about-teaser img{width:100%;height:130px;object-fit:cover;object-position:center 42%;border-radius:15px}
+    .about-teaser h2{font-size:25px;margin-bottom:6px}
+    .about-teaser p{color:var(--muted);max-width:60ch}
+    .text-link{display:inline-block;margin-top:9px;color:#963f00;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+    .content-card{background:var(--paper);border-radius:24px;padding:clamp(22px,4vw,36px);box-shadow:var(--shadow);border:1px solid #fff7;max-width:850px}
+    .content-card h2{font-size:clamp(28px,5vw,40px);margin-bottom:12px}
+    .content-card p{color:var(--muted);font-size:17px;max-width:66ch;margin:0 0 14px}
+    .primary-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 18px;border-radius:12px;background:var(--orange);color:var(--text);font-size:15px;font-weight:800}
+    .about-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:center;max-width:none}
+    .about-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 43%;border-radius:16px}
+    .social-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .social-links a{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:800;background:#fff5}
+    .social-links a:first-child{background:var(--orange);border-color:transparent}
+    .contact{margin-top:20px}
+    .contact h2{font-size:26px;margin:0 0 8px}
+    .contact p{margin:0 0 7px}
+    .footer{border-top:1px solid var(--line);background:#ffffff30}
+    .footer-inner{padding-block:24px;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .footer-brand{font-family:Georgia,serif;font-weight:900;font-size:18px}
+    .footer-brand span{display:block;color:var(--muted);font:13px Arial,sans-serif;margin-top:4px}
+    .footer-links{display:flex;flex-wrap:wrap;gap:16px;font-weight:700;color:var(--muted);font-size:14px}
+    .footer-links a:hover,.page-nav a:hover,.social-links a:hover{text-decoration:underline;text-underline-offset:3px}
+    @media(min-width:950px){.catalog .product-card:first-child:last-child{grid-column:1/-1}}
+    @media(max-width:700px){.topbar-inner,.page,.footer-inner{padding-inline:16px}.page{padding-block:24px 36px}.product-card,.about-card{grid-template-columns:1fr;gap:20px}.product-media{max-height:300px;aspect-ratio:5/4}.about-teaser{grid-template-columns:100px minmax(0,1fr);gap:12px}.about-teaser img{height:110px}.about-teaser h2{font-size:22px}.about-teaser p{font-size:14px}.brandrow{min-height:64px}.mini-logo{width:38px;height:38px}.page-nav a{font-size:14px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{gap:12px}}
+    @media(max-width:350px){.brand{font-size:16px;gap:5px}.mini-logo{width:32px;height:32px}.languages button{min-width:34px;padding-inline:5px}.product-details{gap:12px 18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <div class="site-shell">
-    <header class="topbar"><div class="topbar-inner"><div class="brandrow"><img class="mini-logo" src="logo.png" alt="Henk Rides Bikes logo"><div class="brandname">Henk Rides Bikes</div></div><nav class="page-nav" aria-label="Page navigation"><button class="active" data-page="0" type="button">Home</button><button data-page="1" type="button">Gear</button><button data-page="2" type="button">Garage</button><button data-page="3" type="button">Routes</button><div class="nav-track" aria-hidden="true"><div class="nav-indicator"></div></div></nav></div></header>
-    <main class="pages" id="pages">
-      <section class="page" aria-label="Home page"><div class="page-inner"><header class="hero-header"><img class="logo" src="logo.png" alt="Henk Rides Bikes logo"><h1>Henk Rides Bikes</h1><p class="tagline">Process over Horsepower.</p></header><section class="hero-card" aria-label="Introduction"><img class="hero-photo" src="hero.jpg" alt="Henk sitting on his Honda Transalp during an off-road ride"><div class="intro"><p class="intro-lead">No showroom builds. No endless budgets. Just motorcycles, tools, mistakes, and adventures.</p><p>Ride along.</p></div></section><div class="home-grid"><nav class="linkgrid" aria-label="Social links"><a class="linkcard primary" href="https://www.instagram.com/henkridesbikes/" target="_blank" rel="noopener"><div class="icon">◎</div><div><div class="label">Instagram</div><div class="sub">Main channel · @henkridesbikes</div></div></a><a class="linkcard" href="https://www.youtube.com/@henkridesbikes/shorts" target="_blank" rel="noopener"><div class="icon">▶</div><div><div class="label">YouTube Shorts</div><div class="sub">Short riding clips and garage updates</div></div></a><a class="linkcard" href="https://www.tiktok.com/@henkridesbikes" target="_blank" rel="noopener"><div class="icon">♪</div><div><div class="label">TikTok</div><div class="sub">Quick clips, fails and project chaos</div></div></a></nav><a class="linkcard" href="mailto:thedutchridelong@gmail.com"><div class="icon">🤝</div><div><div class="label">Let's build something together</div><div class="sub">Got an idea, a motorcycle project, a product you'd like me to test, or just want to get in touch? I'd love to hear from you.</div><div class="sub">thedutchridelong@gmail.com</div><div class="contact-note">Still using my original email address.</div></div></a></div><footer class="footer">© 2026 Henk Rides Bikes · henkridesbikes.com</footer></div></section>
-      <section class="page" aria-label="Gear and setup page"><div class="page-inner"><div class="page-title"><h2>Gear & setup</h2><p>The riding gear, camera equipment and bike setup I actually use. This page is ready for affiliate links later.</p></div><div class="gear-grid"><article class="card"><h3>Riding gear</h3><p>Helmet, jacket, trousers, boots, gloves and everything that keeps the ride comfortable.</p><div class="chips"><span class="chip">Helmet</span><span class="chip">ADV suit</span><span class="chip">Boots</span></div></article><article class="card"><h3>Camera setup</h3><p>The cameras, audio and mounts used to capture rides without turning every trip into a film production.</p><div class="chips"><span class="chip">Insta360</span><span class="chip">Action camera</span><span class="chip">DJI Mic 2</span></div></article><article class="card"><h3>Navigation</h3><p>Navigation devices, phone mounts and route tools used on-road and off-road.</p><div class="chips"><span class="chip">Garmin</span><span class="chip">GPX</span><span class="chip">Phone mount</span></div></article><article class="card placeholder"><strong>Affiliate links coming later</strong><p>Products can be added here with a short explanation, image, price indication and affiliate button.</p></article></div></div></section>
-      <section class="page" aria-label="Current garage page"><div class="page-inner"><div class="page-title"><h2>Current garage</h2><p>The bikes currently taking up space, consuming parts and creating new excuses to get out and ride.</p></div><div class="garage"><article class="card"><h3>Honda XL600V Transalp</h3><p class="subtitle">The adventure build</p><p>Old-school allroad, TET-ready and built to take a beating.</p><div class="chips"><span class="chip">Adventure</span><span class="chip">Off-road</span><span class="chip">Travel</span></div></article><article class="card"><h3>Honda NX650 Dominator</h3><p class="subtitle">The Italy trip bike</p><p>Simple, capable and made for questionable roads.</p><div class="chips"><span class="chip">Dual sport</span><span class="chip">Single cylinder</span><span class="chip">Travel</span></div></article><article class="card"><h3>Suzuki GSX600F</h3><p class="subtitle">The Frikandel Ferrari</p><p>A future café racer and a project with more character than budget.</p><div class="chips"><span class="chip">Café racer</span><span class="chip">Project bike</span><span class="chip">Garage build</span></div></article></div></div></section>
-      <section class="page" aria-label="Downloadable routes page"><div class="page-inner"><div class="page-title"><h2>Routes</h2><p>Downloadable GPX routes from rides and trips. This section is ready to be filled later.</p></div><div class="routes-grid"><article class="card placeholder"><strong>First route coming later</strong><p>Each route can include a title, region, distance, difficulty, surface type and a GPX download button.</p><div class="chips"><span class="chip">GPX</span><span class="chip">Distance</span><span class="chip">Difficulty</span></div></article><article class="card placeholder"><strong>Built for future additions</strong><p>New routes can be added without changing the structure of the page.</p></article></div></div></section>
+  <div class="shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brandrow">
+          <a class="brand" href="#shop"><img class="mini-logo" src="logo.png" alt="" width="44" height="44">Henk Rides Bikes</a>
+          <div class="languages" role="group" aria-label="Taal / Language">
+            <button type="button" lang="nl" data-language="nl" aria-pressed="true" aria-label="Nederlands">NL</button>
+            <button type="button" lang="en" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+          </div>
+        </div>
+        <nav class="page-nav" aria-label="Navigatie / Navigation">
+          <a href="#shop" data-page="shop" aria-current="page">Shop</a>
+          <a href="#my-bike" data-page="my-bike" data-en="My Bike">Mijn motor</a>
+          <a href="#about" data-page="about" data-en="About me">Over mij</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="shop" class="page" aria-labelledby="shop-title">
+        <header class="page-title">
+          <h1 id="shop-title">Shop</h1>
+          <p data-en="For little motorcycle fans and everyone who loves life on two wheels.">Voor kleine motorfans en iedereen die van motoren houdt.</p>
+        </header>
+        <div class="catalog">
+          <article class="product-card" data-product-id="abc-motorfietsonderdelen-nl" data-category="books" data-status="coming-soon">
+            <div class="product-media" aria-label="Tijdelijke illustratie, boekomslag volgt" data-en-label="Temporary illustration; book cover to come">
+              <div class="letter-art"><strong aria-hidden="true">A<span>B</span>C</strong><p data-en="Book cover to come">Boekomslag volgt</p></div>
+            </div>
+            <div class="product-info">
+              <span class="status" data-en="Coming soon">Binnenkort verkrijgbaar</span>
+              <h2 lang="nl">ABC van Motorfietsonderdelen</h2>
+              <p data-en="Discover the world of motorcycles, one letter at a time. A playful first alphabet book for the youngest motorcycle fans.">Ontdek de wereld van motoren, letter voor letter. Een vrolijk eerste ABC-boek voor de allerkleinste motorliefhebbers.</p>
+              <dl class="product-details">
+                <div><dt data-en="Age">Leeftijd</dt><dd data-en="0–4 years">0–4 jaar</dd></div>
+                <div><dt data-en="Size">Formaat</dt><dd>16 × 16 cm</dd></div>
+                <div><dt data-en="Language">Taal</dt><dd data-en="Dutch">Nederlands</dd></div>
+              </dl>
+              <p class="availability"><span><strong data-en="Not available to order yet">Nog niet te bestellen</strong><span data-en="More information will follow when the book is ready.">Meer informatie volgt zodra het boek klaar is.</span></span></p>
+            </div>
+          </article>
+        </div>
+        <aside class="about-teaser" aria-labelledby="teaser-title">
+          <img src="hero.jpg" alt="Henk tijdens een eerdere motorrit" data-en-alt="Henk on a previous motorcycle ride" loading="lazy" width="180" height="130">
+          <div><h2 id="teaser-title" data-en="The rider behind the book">De motorrijder achter het boek</h2><p data-en="I'm Henk. I love exploring, working on motorcycles and sharing what I learn along the way.">Ik ben Henk. Ik ontdek graag nieuwe plekken, sleutel aan motoren en deel wat ik onderweg leer.</p><a class="text-link" href="#about" data-en="Get to know me →">Leer me kennen →</a></div>
+        </aside>
+      </section>
+      <section id="my-bike" class="page" aria-labelledby="bike-title">
+        <header class="page-title"><h1 id="bike-title" data-en="My Bike">Mijn motor</h1><p data-en="One bike, plenty of projects and adventures.">Eén motor, genoeg projecten en nieuwe avonturen.</p></header>
+        <article class="content-card">
+          <h2>CFMOTO 450MT</h2>
+          <p data-en="The 450MT is my current adventure motorcycle. I enjoy making it my own, trying new upgrades and getting out for a ride.">De 450MT is mijn huidige adventure-motor. Ik maak hem graag eigen, probeer nieuwe aanpassingen uit en ga er vooral lekker mee op pad.</p>
+          <p data-en="On YouTube I share the build, the rides and everything I learn along the way — including the things that don't quite go to plan.">Op YouTube deel ik de aanpassingen, mijn ritten en de dingen die ik onderweg leer. Ook als het niet helemaal gaat zoals gepland.</p>
+          <a class="primary-link" href="https://www.youtube.com/@henkridesbikes" target="_blank" rel="noopener" data-en="Follow the build on YouTube">Volg het project op YouTube</a>
+        </article>
+      </section>
+      <section id="about" class="page" aria-labelledby="about-title">
+        <header class="page-title"><h1 id="about-title" data-en="About me">Over mij</h1></header>
+        <article class="content-card about-card">
+          <img src="hero.jpg" alt="Henk op zijn eerdere Honda Transalp" data-en-alt="Henk on his former Honda Transalp" loading="lazy" width="480" height="360">
+          <div><h2 data-en="Hi, I'm Henk.">Hoi, ik ben Henk.</h2><p data-en="Henk Rides Bikes is all about motorcycles, curiosity and the joy of making things. From a ride down an unfamiliar road to a project in the garage, I like sharing the process as much as the result.">Henk Rides Bikes draait om motoren, nieuwsgierigheid en plezier in het maken. Of het nu gaat om een nieuwe route of een project in de schuur: ik deel graag het verhaal achter het resultaat.</p><p data-en="And now, I'm bringing that love of motorcycles to the next generation with my first alphabet book.">Met mijn eerste ABC-boek wil ik die liefde voor motoren ook doorgeven aan de volgende generatie.</p><div class="social-links"><a href="https://www.youtube.com/@henkridesbikes" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/henkridesbikes/" target="_blank" rel="noopener">Instagram</a></div></div>
+        </article>
+        <article class="content-card contact"><h2 data-en="Get in touch">Contact</h2><p data-en="A question, an idea or interested in working together? I'd love to hear from you.">Een vraag, een idee of interesse in een samenwerking? Ik hoor graag van je.</p><a class="text-link" href="mailto:henkridesbikes@gmail.com">henkridesbikes@gmail.com</a></article>
+      </section>
     </main>
+    <footer class="footer"><div class="footer-inner">
+      <div class="footer-brand">Process over Horsepower.<span>© <span id="year">2026</span> Henk Rides Bikes</span></div>
+      <nav class="footer-links" aria-label="Contact and social media"><a href="https://www.youtube.com/@henkridesbikes" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/henkridesbikes/" target="_blank" rel="noopener">Instagram</a><a href="mailto:henkridesbikes@gmail.com" data-en="Email">E-mail</a></nav>
+    </div></footer>
   </div>
   <script>
-    const pages=document.getElementById('pages');const buttons=[...document.querySelectorAll('.page-nav button')];const indicator=document.querySelector('.nav-indicator');let currentPage=0,touchStartX=0,touchStartY=0;
-    function showPage(index){currentPage=Math.max(0,Math.min(3,index));pages.style.transform=`translateX(-${currentPage*25}%)`;indicator.style.transform=`translateX(${currentPage*100}%)`;buttons.forEach((button,i)=>{button.classList.toggle('active',i===currentPage);button.setAttribute('aria-current',i===currentPage?'page':'false')});window.scrollTo({top:0,behavior:'smooth'})}
-    buttons.forEach(button=>button.addEventListener('click',()=>showPage(Number(button.dataset.page))));
-    pages.addEventListener('touchstart',event=>{const touch=event.changedTouches[0];touchStartX=touch.screenX;touchStartY=touch.screenY},{passive:true});
-    pages.addEventListener('touchend',event=>{const touch=event.changedTouches[0];const deltaX=touch.screenX-touchStartX;const deltaY=touch.screenY-touchStartY;if(Math.abs(deltaX)>55&&Math.abs(deltaX)>Math.abs(deltaY)*1.2){if(deltaX<0)showPage(currentPage+1);if(deltaX>0)showPage(currentPage-1)}},{passive:true});
-    document.addEventListener('keydown',event=>{if(event.key==='ArrowRight')showPage(currentPage+1);if(event.key==='ArrowLeft')showPage(currentPage-1)});showPage(0);
+    (() => {
+      const tabs = Array.from(document.querySelectorAll('[data-page]'));
+      const pages = Array.from(document.querySelectorAll('main > .page'));
+      const languageButtons = Array.from(document.querySelectorAll('[data-language]'));
+      const translations = Array.from(document.querySelectorAll('[data-en]')).map(el => ({el,nl:el.textContent,en:el.dataset.en}));
+      const translatedAttrs = [
+        ...Array.from(document.querySelectorAll('[data-en-alt]')).map(el=>({el,attribute:'alt',nl:el.getAttribute('alt'),en:el.dataset.enAlt})),
+        ...Array.from(document.querySelectorAll('[data-en-label]')).map(el=>({el,attribute:'aria-label',nl:el.getAttribute('aria-label'),en:el.dataset.enLabel}))
+      ];
+      let lang = 'nl';
+      try {
+        const saved = localStorage.getItem('hrb-language');
+        if (saved === 'en' || saved === 'nl') lang = saved;
+        else if (navigator.language && !navigator.language.toLowerCase().startsWith('nl')) lang = 'en';
+      } catch (_) {}
+      let active = 'shop';
+      function updateTitle() {
+        const label = tabs.find(tab=>tab.dataset.page===active)?.textContent || 'Shop';
+        document.title = label + ' — Henk Rides Bikes';
+      }
+      function setLanguage(next, persist=true) {
+        lang = next === 'en' ? 'en' : 'nl';
+        document.documentElement.lang = lang;
+        translations.forEach(item=>{item.el.textContent=item[lang]});
+        translatedAttrs.forEach(item=>item.el.setAttribute(item.attribute,item[lang]));
+        languageButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.language===lang)));
+        if(persist)try{localStorage.setItem('hrb-language',lang)}catch(_){}
+        updateTitle();
+      }
+      function showPage(scroll=false) {
+        const id=location.hash.slice(1);
+        active=pages.some(p=>p.id===id)?id:'shop';
+        pages.forEach(page=>{page.hidden=page.id!==active});
+        tabs.forEach(tab=>{if(tab.dataset.page===active)tab.setAttribute('aria-current','page');else tab.removeAttribute('aria-current')});
+        updateTitle();
+        if(scroll)window.scrollTo({top:0,behavior:'auto'});
+      }
+      languageButtons.forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.language)));
+      window.addEventListener('hashchange',()=>showPage(true));
+      showPage();
+      setLanguage(lang,false);
+      document.getElementById('year').textContent=String(new Date().getFullYear());
+    })();
   </script>
 </body>
 </html>
