@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henk Rides Bikes — Checkout test</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ebe6dc;color:#11100f;font:16px/1.6 Arial,sans-serif}main{max-width:760px;margin:auto;padding:30px 18px 50px}h1,h2{font-family:Georgia,serif;line-height:1.15;letter-spacing:-.03em}h1{font-size:clamp(30px,6vw,46px);margin-bottom:10px}h2{font-size:23px;margin-top:0}.tag{display:inline-block;background:#f8dfc0;border-radius:20px;padding:5px 12px;font-weight:bold}.panel{background:#f8f2e9;border-radius:22px;padding:24px;margin-top:18px;box-shadow:0 10px 24px #22180b14}input{width:100%;padding:12px;border:1px solid #8a8074;border-radius:8px;font:inherit;background:white}label{display:block;font-weight:bold;margin:12px 0 6px}a{color:#963f00}a.checkout{display:inline-block;background:#f47b00;color:#111;padding:12px 17px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px}a.checkout[hidden]{display:none}code{overflow-wrap:anywhere}button,input,a{font:inherit}li{margin:7px 0}.muted{color:#625d55}.notice{font-weight:bold;color:#963f00}
+</style>
+</head>
+<body><main>
+<span class="tag">Alleen testomgeving</span>
+<h1>Checkout testen</h1>
+<p>Test het bestelproces voor Henk Rides Bikes zonder echte betalingen. Deze pagina staat uitsluitend in de aparte checkout-sandbox-branch, niet op de openbare website.</p>
+<div class="panel">
+<h2>1. Maak een Stripe-testomgeving</h2>
+<ol>
+<li>Open <a href="https://dashboard.stripe.com/" target="_blank" rel="noopener">Stripe Dashboard</a> en kies een sandbox of Test mode.</li>
+<li>Maak het testproduct ABC van Motorfietsonderdelen aan met een fictieve testprijs.</li>
+<li>Maak een eenmalige <strong>Payment Link</strong>. Stel het testverzendadres, toegestane landen, verzendkosten en testbetaalmethoden in.</li>
+<li>Kopieer de testlink. Deel geen geheime API-sleutel of inloggegevens.</li>
+</ol>
+</div>
+<div class="panel">
+<h2>2. Test als klant</h2>
+<label for="link">Stripe-testlink</label>
+<input id="link" type="url" autocomplete="off" spellcheck="false" placeholder="https://buy.stripe.com/test_…" aria-describedby="validation">
+<p id="validation" class="muted" role="status">Voer een geldige Stripe-testlink in.</p>
+<a id="checkout" class="checkout" target="_blank" rel="noopener noreferrer" hidden>Open testcheckout</a>
+<p>Gebruik uitsluitend Stripe-testbetaalmiddelen en fictieve adresgegevens. Voor kaartbetalingen: <code>4242 4242 4242 4242</code>, een toekomstige vervaldatum en een fictieve CVC. Zie de <a href="https://docs.stripe.com/testing" target="_blank" rel="noopener">officiële testinstructies</a>.</p>
+<p class="notice">Live-betaallinks worden geweigerd. Er wordt niets opgeslagen of betaald vanaf deze pagina.</p>
+</div>
+<div class="panel">
+<h2>3. Controleer het volledige proces</h2>
+<ul>
+<li>Correcte productnaam, testprijs en verzendkosten.</li>
+<li>Verzendadres verplicht en alleen gewenste landen beschikbaar.</li>
+<li>Geslaagde en mislukte of afgebroken testbetaling.</li>
+<li>Testbetaling in het Stripe-dashboard, gekoppeld aan het juiste verzendadres.</li>
+<li>Bevestigingspagina en eventuele e-mailontvangst volgens de Stripe-testinstellingen.</li>
+</ul>
+<p>Voor een assortiment met meerdere soorten artikelen is later een echte winkelwagen met servergestuurde prijzen, voorraad, varianten en verzendberekening nodig, of een beheerd e-commerceplatform. Gebruik GitHub Pages niet als productie-webshop.</p>
+</div>
+</main><script>
+const field=document.getElementById('link'),checkout=document.getElementById('checkout'),feedback=document.getElementById('validation');
+function isTestLink(value){try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='buy.stripe.com'&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&/^\/test_[A-Za-z0-9]+$/.test(u.pathname)}catch{return false}}
+field.addEventListener('input',()=>{const url=field.value.trim();if(isTestLink(url)){checkout.href=url;checkout.hidden=false;feedback.textContent='Geldige testlink. De betaling vindt plaats in Stripe.'}else{checkout.hidden=true;checkout.removeAttribute('href');feedback.textContent=url?'Alleen een Stripe-testlink met https://buy.stripe.com/test_ wordt geaccepteerd.':'Voer een geldige Stripe-testlink in.'}});
+</script></body></html>
